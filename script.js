@@ -24,8 +24,6 @@ registrationForm.addEventListener("submit", async function (event) {
     fullName: document.getElementById("fullname").value.trim(),
     phone: document.getElementById("phone").value.trim(),
     email: document.getElementById("email").value.trim(),
-    department: document.getElementById("department").value.trim(),
-    level: document.getElementById("level").value
   };
 
   formMessage.textContent = "Submitting your registration...";
