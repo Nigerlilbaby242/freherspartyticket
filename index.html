@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f">
+  <meta name="description" content="Official NASACSS University of Ilorin Freshers' Week 2026 ticket registration.">
+  <title>NASACSS Freshers' Week 2026 | E-Ticket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+
+    <a href="#home" class="logo" aria-label="NASACSS home">
+      <img src="WhatsApp Image 2026-12-08 at 4.35.47 AM.jpeg" alt="NASACSS Logo" class="logo-img">
+      <img src="Red and Blue Modern School Logo_20261027_072409_0000 (1).png" alt="University Logo" class="logo-img">
+
+      <span>
+        NASACSS
+        <small>UNIVERSITY OF ILORIN</small>
+      </span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#event">The Event</a>
+      <a href="#ticket">Ticket</a>
+    </nav>
+    <a href="#registration" class="nav-button">Get Your Ticket</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow">NATIONAL STUDENTS' ASSOCIATION OF CRIMINOLOGY AND SECURITY STUDIES</span>
+        <h1>FRESHERS'<br><span>WEEK 2026</span></h1>
+        <p class="hero-description">A new chapter. New possibilities. One unforgettable experience.</p>
+        <div class="hero-details">
+          <span>UNIVERSITY OF ILORIN</span><span class="dot">•</span><span>2026/2027 SESSION</span>
+        </div>
+        <a href="#ticket" class="primary-button">Explore Tickets <span>→</span></a>
+      </div>
+      <div class="hero-bottom">
+        <span>THE POSSIBILITY ADMINISTRATION</span>
+        <span>© NASACSS 2026</span>
+      </div>
+    </section>
+
+    <section class="flyer-section" id="event">
+      <div class="flyer-heading">
+        <span class="section-label">THE MAIN EVENT</span>
+        <h2>THE PARTY: UNFILTERED</h2>
+        <p>Get ready for an unforgettable experience.</p>
+      </div>
+      <div class="flyer-container">
+        <img src="National Student’s Association of Criminology and security Studies (7).png" alt="NASACSS Freshers' Week event flyer: The Party Unfiltered">
+      </div>
+      <a href="#registration" class="primary-button">Get Your Ticket — ₦5,000 →</a>
+    </section>
+
+    <section class="about section" id="about">
+      <span class="section-label">THE EXPERIENCE</span>
+      <h2>More than just a party.</h2>
+      <p>Welcome to NASACSS Freshers' Week 2026. Get ready to connect, celebrate and experience an unforgettable beginning to your university journey.</p>
+    </section>
+
+    <section class="ticket-section section" id="ticket">
+      <div class="ticket-card">
+        <span class="section-label">SECURE YOUR SPOT</span>
+        <h2>Get Your E-Ticket</h2>
+        <p>One flat ticket price. No additional platform booking fee.</p>
+        <div class="price">₦5,000</div>
+        <span class="ticket-type">FRESHERS' WEEK ACCESS</span>
+        <a href="#registration" class="primary-button">Register Now <span>→</span></a>
+        <div class="ticket-note"><span>✓</span> Digital ticket delivery <span>✓</span> QR code admission</div>
+      </div>
+    </section>
+
+    <section class="registration section" id="registration">
+      <span class="section-label">TICKET REGISTRATION</span>
+      <h2>Join the experience.</h2>
+      <p>Complete your details below to begin your ticket registration.</p>
+      <form id="registrationForm">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" autocomplete="name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+
+        <label for="department">Department</label>
+        <input type="text" id="department" name="department" placeholder="Enter your department" required>
+
+        <label for="level">Level</label>
+        <select id="level" name="level" required>
+          <option value="">Select your level</option>
+          <option>100 Level</option>
+          <option>200 Level</option>
+          <option>300 Level</option>
+          <option>400 Level</option>
+          <option>500 Level</option>
+        </select>
+
+        <div class="form-price"><span>Ticket price</span><strong>₦5,000</strong></div>
+        <button type="submit" class="primary-button form-button">Submit Registration <span>→</span></button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+        <p class="form-disclaimer"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <h3>NASACSS</h3>
+    <p>National Students' Association of Criminology and Security Studies</p>
+    <p>University of Ilorin Chapter</p>
+    <small>© 2026 NASACSS. All Rights Reserved.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
